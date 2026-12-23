@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Ahmed Abdullah’s Facebook timeline posts in English and Bengali, organized by theme and year.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Ahmed Abdullah · The post library</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/posts.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to posts</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div><p class="eyebrow">AHMED ABDULLAH / THE POST LIBRARY</p><h1>Ideas, observations<br>&amp; memories.</h1><p class="intro">A collection of Facebook writing in English and বাংলা.</p></div>
+      <div class="archive-info"><p>Browse by curiosity.<br>Find a thought. Revisit a year.</p><a href="about.html">About this collection</a></div>
+    </div>
+  </header>
+  <p id="loading" class="loading" role="status">Loading the collection…</p>
+  <noscript><p class="loading">Please enable JavaScript to search and browse this collection.</p></noscript>
+  <div class="layout" id="app" hidden>
+    <aside class="sidebar" aria-label="Themes">
+      <p class="eyebrow">EXPLORE BY THEME</p>
+      <nav id="themes" aria-label="Filter by theme"></nav>
+      <p class="sidebar-note">Thoughts overlap. A post may appear in more than one theme.</p>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="overview"><span><strong id="total">—</strong> text posts</span><span id="date-range"></span><span>বাংলা + English</span></div>
+      <section class="filters" aria-label="Search and filters">
+        <label class="search-label" for="search">Search the collection</label>
+        <div class="search-row"><input id="search" type="search" placeholder="A word, a name, an idea… ধর্ম, science, Tolstoy" autocomplete="off"><button type="button" id="reset" class="quiet">Reset</button></div>
+        <div class="filter-row">
+          <label>Year<select id="year"><option value="">All years</option></select></label>
+          <label>Language<select id="language"><option value="">All languages</option></select></label>
+          <label>Order<select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="longest">Longest first</option></select></label>
+          <label class="check"><input type="checkbox" id="hide-repeats" checked> Hide matching repeats</label>
+        </div>
+      </section>
+      <section class="results-heading"><div><p class="eyebrow">THE COLLECTION</p><h2 id="section-title">All posts</h2></div><p id="result-count" role="status" aria-live="polite"></p></section>
+      <p id="section-description" class="theme-description"></p>
+      <div id="results"></div>
+      <nav class="pagination" aria-label="Results pages"><button id="previous" type="button" class="quiet">Previous</button><span id="page-count"></span><button id="next" type="button" class="quiet">Next</button></nav>
+      <footer>Collected over the years. Organized for rediscovery. <a href="about.html">About the archive</a></footer>
+    </main>
+  </div>
+</body>
+</html>
